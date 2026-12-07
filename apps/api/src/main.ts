@@ -28,7 +28,7 @@ async function bootstrap(): Promise<void> {
     app.useWebSocketAdapter(new IoAdapter(app));
   }
 
-  const port = Number(process.env.PORT ?? 3001);
+  const port = Number(process.env.PORT ?? 3002);
   await app.listen(port);
 }
 

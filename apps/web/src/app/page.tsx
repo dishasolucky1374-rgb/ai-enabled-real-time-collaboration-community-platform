@@ -16,7 +16,7 @@ interface PostPage {
 export const dynamic = 'force-dynamic';
 
 async function getPosts(): Promise<PostPage> {
-  const apiUrl = process.env.API_URL ?? 'http://localhost:3001/api';
+  const apiUrl = process.env.API_URL ?? 'http://localhost:3002/api';
   const response = await fetch(`${apiUrl}/posts?take=20`, { cache: 'no-store' });
   if (!response.ok) {
     throw new Error(`Could not load community posts (HTTP ${response.status}).`);

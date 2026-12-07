@@ -21,7 +21,7 @@ export default function PostComposer() {
 
     setSaving(true);
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3001/api';
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3002/api';
       const response = await fetch(`${apiUrl}/posts`, {
         method: 'POST',
         headers: {

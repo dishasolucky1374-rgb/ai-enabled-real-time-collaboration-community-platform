@@ -23,7 +23,7 @@ export default function LoginPage() {
     setError('');
     setSaving(true);
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3001/api';
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3002/api';
       const response = await fetch(`${apiUrl}/auth/${mode}`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },

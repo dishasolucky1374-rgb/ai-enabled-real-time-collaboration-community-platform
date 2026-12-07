@@ -31,7 +31,9 @@ The public feed is server-rendered, and its API uses cursor pagination with data
 5. Start the API and web app: `npm run dev`.
 6. Open `http://localhost:3000`.
 
-The API listens on port 3001. Register from `/login`, create posts from the home feed, and join the `general` room at `/chat`.
+The API listens on port 3002 by default to avoid colliding with other local projects. Register from `/login`, create posts from the home feed, and join the `general` room at `/chat`. If your PostgreSQL server uses a non-default port, update `DATABASE_URL` in `apps/api/.env`.
+
+For example, if PostgreSQL listens on port `1374`, use `postgresql://<user>:<password>@localhost:1374/<database>?schema=public` for `DATABASE_URL`. Do not commit the real `.env` file or share its password.
 
 ## AI moderation
 

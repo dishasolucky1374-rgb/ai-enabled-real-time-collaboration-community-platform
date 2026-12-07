@@ -26,7 +26,7 @@ export default function ModerationForm() {
 
     setLoading(true);
     try {
-      const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3001/api';
+      const apiUrl = process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:3002/api';
       const response = await fetch(`${apiUrl}/moderation/suggest`, {
         method: 'POST',
         headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },

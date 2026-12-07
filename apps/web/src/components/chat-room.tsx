@@ -25,7 +25,7 @@ export default function ChatRoom() {
       return;
     }
 
-    const socketUrl = process.env.NEXT_PUBLIC_WS_URL ?? 'http://localhost:3001';
+    const socketUrl = process.env.NEXT_PUBLIC_WS_URL ?? 'http://localhost:3002';
     const socket = io(socketUrl, { auth: { token }, transports: ['websocket'] });
     socketRef.current = socket;
     socket.on('connect', () => {
