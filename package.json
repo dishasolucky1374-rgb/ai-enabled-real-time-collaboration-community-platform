@@ -1,0 +1,25 @@
+{
+  "name": "community-platform",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev -w @community/api\" \"npm run dev -w @community/web\"",
+    "build": "npm run build -w @community/api && npm run build -w @community/web",
+    "db:generate": "npm run db:generate -w @community/api",
+    "db:migrate": "npm run db:migrate -w @community/api"
+  },
+  "overrides": {
+    "@prisma/config": {
+      "effect": "3.22.1"
+    },
+    "engine.io-client@6.6.8": {
+      "ws": "8.23.1"
+    },
+    "ws": "8.23.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
